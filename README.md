@@ -15,6 +15,8 @@
 
 </div>
 
+> **Also check out [TexPack Studio](https://github.com/Harshcodde/texpack-studio)** ([Free on itch.io](https://harshcodde.itch.io/texpack-studio)) — our free companion PBR texture channel packer (Unreal/Godot ORM, Unity Mask Map & DirectX/OpenGL Normal flip).
+
 ---
 
 ## App Preview
